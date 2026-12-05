@@ -11,7 +11,9 @@ One campaign = three things, kept together:
 2. **Email design**: a 720px-wide email (hero image + live text + one button), saved as a **draft** in the
    `email_designs` table. It appears in Admin → Emails & Updates → **Designs**, where an admin previews it on
    computer and phone and clicks **Approve**.
-3. **Caption**: the WhatsApp text sent with the image (with a tracked link).
+3. **Caption**: the WhatsApp text sent with the image: one sentence at most, mainly a CTA with a tracked link
+   (e.g. "Start Practising with complimentary CMT Level II sample questions: https://fincoursa.com/go/cmt-free-sample?v=whatsapp").
+   No long or multi-paragraph captions; the image carries the message.
 
 The image and caption are attached to the email design (`whatsapp_images`, `whatsapp_caption`), so the team can
 download the image and copy the caption from the Designs page.
@@ -60,3 +62,4 @@ download the image and copy the caption from the Designs page.
 - The legal entity is "PRJ International" (no country after it).
 - Test emails go to team@fincoursa.com only. Keep the user's personal email private.
 - Ask before changing anything already approved or live.
+- WhatsApp captions: no more than one sentence, mainly the CTA and a tracked link (`?v=<channel>`).
