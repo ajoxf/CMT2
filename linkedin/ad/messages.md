@@ -103,3 +103,31 @@ Subject options
 4. Your first candles are on us
 
 Preview text: A complimentary CMT Level II sample set: questions from every section, charts included, every answer explained.
+
+---
+
+# Live Masterclass: Chart Analysis & Technical Indicators (Dean Rogers, CMT)
+
+Image (whatsapp/): FinCoursa-Masterclass-Chart-Analysis.jpg. Email design in Admin -> Emails: "Masterclass: Chart Analysis & Technical Indicators" (draft).
+Use v=masterclass-whatsapp, v=masterclass-linkedin etc. on the link.
+
+## WhatsApp (send the image, paste this as the caption)
+
+Live Masterclass: Chart Analysis & Technical Indicators
+
+Join Dean Rogers, CMT, President of Kase & Company, for a two-day live masterclass on reading price charts and applying technical indicators, aligned to the Chartered Market Technician (CMT) Level I curriculum.
+
+- Live sessions with Q&A
+- Recordings on FinCoursa
+- Study community on WhatsApp
+- Bonus section: the Fibonacci Sequence and the Golden Ratio
+
+22 & 23 January 2027, 7:00 pm IST / 5:30 pm GST / 1:30 pm UK / 8:30 am ET (3 hours each day)
+$199
+
+Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass?v=masterclass-whatsapp
+
+## Email
+
+Subject: Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
+Preview text: A two-day live masterclass with Dean Rogers, CMT. 22 & 23 January 2027, $199.
