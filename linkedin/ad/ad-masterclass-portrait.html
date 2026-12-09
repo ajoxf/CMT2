@@ -1,0 +1,88 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap">
+<style>
+  :root { --lime:#d6fd3b; --ink:#0a0a0a; --muted:rgba(255,255,255,.58); --soft:rgba(255,255,255,.80); --line:rgba(255,255,255,.14); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1080px; height:1350px; background:#000; font-family:"Satoshi",system-ui,sans-serif; color:#fff; overflow:hidden; }
+  .ad { position:relative; width:1080px; height:1350px; padding:52px 72px 44px; display:flex; flex-direction:column; }
+  .photo { position:absolute; top:0; right:0; width:760px; height:640px; background:url(masterclass-presenter.jpg) 60% 0/cover; }
+  .photo::after { content:""; position:absolute; inset:0; background:
+      linear-gradient(90deg, #000 0%, rgba(0,0,0,.85) 22%, rgba(0,0,0,.2) 52%, rgba(0,0,0,0) 70%),
+      linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 58%, rgba(0,0,0,.97) 74%, #000 80%); }
+  .ad > *:not(.photo) { position:relative; }
+  .ad > .who { position:absolute; }
+
+  .top { display:flex; justify-content:space-between; align-items:center; }
+  .top img { height:36px; }
+  .live { display:flex; align-items:center; gap:12px; border:1.5px solid rgba(214,253,59,.55); border-radius:999px; padding:10px 20px; font-size:17px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(0,0,0,.45); }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--lime); box-shadow:0 0 0 6px rgba(214,253,59,.18), 0 0 18px rgba(214,253,59,.7); }
+
+  .lockup { margin-top:92px; display:flex; align-items:stretch; gap:16px; font-size:28px; font-weight:700; line-height:1.1; }
+  .lockup::before { content:""; width:6px; flex:none; border-radius:3px; background:var(--lime); }
+  .lockup span { display:flex; flex-direction:column; gap:5px; }
+  .lockup small { font-size:19px; font-weight:500; color:var(--soft); }
+  .lockup em { font-style:normal; color:var(--lime); }
+  h1 { margin-top:26px; font-size:88px; font-weight:500; line-height:.98; letter-spacing:-.045em; }
+  h1 em { font-style:normal; font-weight:700; color:var(--lime); }
+  .tag { margin-top:20px; font-size:34px; font-weight:700; letter-spacing:-.02em; color:#fff; }
+  .tag span { color:var(--lime); }
+
+  .who { position:absolute; right:72px; top:586px; text-align:right; }
+  .who b { display:block; font-size:30px; font-weight:700; letter-spacing:-.01em; }
+  .who span { display:block; margin-top:4px; font-size:19px; color:var(--soft); }
+  .who::after { content:""; display:block; margin:14px 0 0 auto; width:56px; height:5px; border-radius:3px; background:var(--lime); }
+
+  .inc { margin-top:100px; display:grid; grid-template-columns:1fr 1fr; gap:26px 40px; padding-top:36px; border-top:1px solid var(--line); }
+  .inc div { display:flex; gap:16px; align-items:flex-start; font-size:24px; line-height:1.35; color:var(--soft); }
+  .inc div::before { content:""; flex:none; margin-top:9px; width:10px; height:10px; border-radius:50%; background:var(--lime); }
+  .inc b { color:#fff; font-weight:700; }
+
+  .bonus { margin-top:40px; display:flex; align-items:center; gap:22px; border:1.5px solid rgba(214,253,59,.55); background:rgba(214,253,59,.06); border-radius:20px; padding:24px 28px; }
+  .bonus svg { flex:none; }
+  .bonus .k { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--lime); }
+  .bonus p { margin-top:5px; font-size:23px; font-weight:700; }
+
+  .bar { margin-top:auto; display:grid; grid-template-columns:1.25fr auto; gap:28px; align-items:center; padding:28px 30px; border:1px solid var(--line); border-radius:22px; background:rgba(255,255,255,.035); }
+  .when .k { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--lime); }
+  .when b { display:block; margin-top:6px; font-size:32px; font-weight:700; letter-spacing:-.02em; }
+  .when p { margin-top:6px; font-size:18px; color:var(--soft); line-height:1.45; }
+  .buy { text-align:center; }
+  .price { display:flex; align-items:baseline; justify-content:center; gap:10px; }
+  .price strong { font-size:64px; font-weight:900; letter-spacing:-.045em; line-height:1; }
+  .price i { font-style:normal; font-size:17px; color:var(--muted); }
+  .btn { display:block; margin-top:14px; background:var(--lime); color:var(--ink); border-radius:999px; padding:17px 36px; font-size:22px; font-weight:700; white-space:nowrap; text-decoration:none; }
+  .fine { margin-top:18px; font-size:13px; color:rgba(255,255,255,.4); line-height:1.5; }
+</style></head>
+<body><div class="ad">
+  <div class="photo"></div>
+
+  <div class="top">
+    <img src="logo.png" alt="FinCoursa">
+    <div class="live"><span class="dot"></span>Live Masterclass</div>
+  </div>
+
+  <div class="lockup"><span><small>Chartered Market Technician (CMT)</small><b><em>Level I</em> Exam Prep</b></span></div>
+  <h1>Chart Analysis<br>&amp; Technical<br><em>Indicators</em></h1>
+  <div class="tag">Learn it. <span>Apply it.</span></div>
+
+  <div class="who"><b>Dean Rogers, CMT</b><span>President, Kase &amp; Company</span></div>
+
+  <div class="inc">
+    <div><span><b>Live sessions</b> with Q&amp;A</span></div>
+    <div><span><b>Applied</b> to live markets</span></div>
+    <div><span><b>Recordings</b> on FinCoursa</span></div>
+    <div><span><b>Study community</b> on WhatsApp</span></div>
+  </div>
+
+  <div class="bonus">
+    <svg width="62" height="40" viewBox="0 0 62 40" fill="none" stroke="#d6fd3b" stroke-width="2"><rect x="1" y="1" width="60" height="38" rx="2"/><line x1="38" y1="1" x2="38" y2="39"/><line x1="38" y1="24" x2="61" y2="24"/><path d="M38 39 A37 37 0 0 1 1 2"/><path d="M38 1 A23 23 0 0 1 61 24" stroke-opacity=".6"/></svg>
+    <div><div class="k">Bonus section</div><p>The Fibonacci Sequence and the Golden Ratio</p></div>
+  </div>
+
+  <div class="bar">
+    <div class="when"><div class="k">Live online</div><b>22 &amp; 23 January 2027</b><p>7:00 pm IST &nbsp;·&nbsp; 5:30 pm GST &nbsp;·&nbsp; 1:30 pm UK &nbsp;·&nbsp; 8:30 am ET<br>3 hours each day</p></div>
+    <div class="buy"><div class="price"><strong>$199</strong></div><a class="btn" href="https://fincoursa.com">Register Now &rarr;</a></div>
+  </div>
+  <div class="fine">FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT® and Chartered Market Technician® are trademarks of the CMT Association.</div>
+</div></body></html>
