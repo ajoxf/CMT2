@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap">
+<style>
+  /* Course thumbnail: original photo + small title, top left. ?level=I or ?level=II */
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1376px; height:768px; overflow:hidden; background:#000; font-family:"Satoshi",system-ui,sans-serif; }
+  .t { position:relative; width:1376px; height:768px; background:url(masterclass-thumb-original.jpg) 0 0/cover; }
+  .t::before { content:""; position:absolute; inset:0; background:
+      radial-gradient(ellipse 820px 470px at 0 0, rgba(0,0,0,.9) 0%, rgba(0,0,0,.78) 48%, rgba(0,0,0,0) 100%); }
+  .box { position:absolute; left:56px; top:52px; color:#fff; }
+  .chip { display:inline-flex; align-items:center; gap:10px; background:#d6fd3b; color:#0a0a0a; border-radius:999px; padding:8px 16px; font-size:17px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
+  .chip i { width:8px; height:8px; border-radius:50%; background:#0a0a0a; }
+  .k { margin-top:18px; font-size:18px; font-weight:500; color:rgba(255,255,255,.78); }
+  .box { text-shadow:0 2px 14px rgba(0,0,0,.6); }
+  .chip { text-shadow:none; }
+  h1 { margin-top:6px; font-size:44px; font-weight:700; line-height:1.05; letter-spacing:-.03em; }
+  h1 em { font-style:normal; color:#d6fd3b; }
+</style></head>
+<body><div class="t"><div class="box">
+  <div class="chip"><i></i><span id="lv">Level I</span> &nbsp;·&nbsp; Live Masterclass</div>
+  <div class="k">Chartered Market Technician (CMT)</div>
+  <h1>Chart Analysis &amp;<br>Technical <em>Indicators</em></h1>
+</div></div>
+<script>const l=new URLSearchParams(location.search).get('level'); if(l) document.getElementById('lv').textContent='Level '+l;</script>
+</body></html>
