@@ -1,6 +1,6 @@
 """Email design: Live Masterclass, Chart Analysis & Technical Indicators (Dean Rogers, CMT). Hero image + live text."""
 U = "https://ifmpyoebramjefhpxqjl.supabase.co/storage/v1/object/public/course-images/site/ads/email"
-REV = 3
+REV = 4
 LIME = "#d6fd3b"
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased"
 def T(size, color="#ffffff", weight="400", lh=None, extra=""):
@@ -48,7 +48,8 @@ html = f"""<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="X-
 <tr><td {px};padding-top:14px"><p style="margin:0 0 12px 0;{T(12, LIME, "700", 16, "letter-spacing:1.6px;text-transform:uppercase")}">What We Cover</p>{COVER}</td></tr>
 <tr><td {px};padding-top:28px;font-size:0;line-height:0">{ROW}</td></tr>
 <tr><td {px};padding-top:16px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="{LIME}" style="background-color:{LIME};border-radius:999px"><a href="{course}" target="_blank" style="display:block;padding:17px 10px;{T(18, "#0a0a0a", "700", 24, "text-decoration:none")}">Register Now &rarr;</a></td></tr></table></td></tr>
-<tr><td {px};padding-top:26px"><p style="margin:0;{T(12, "#737373", "400", 18)}">FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT&reg; and Chartered Market Technician&reg; are trademarks of the CMT Association. This masterclass is for educational purposes only and is not investment or trading advice.</p></td></tr>
+<tr><td {px};padding-top:26px"><p style="margin:0;{T(13, "#bdbdbd", "400", 19)}"><strong style="color:#ffffff;font-weight:600">Financial Advice Disclaimer:</strong> This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk, and past performance is not indicative of future results.</p></td></tr>
+<tr><td {px};padding-top:10px"><p style="margin:0;{T(12, "#737373", "400", 18)}">FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT&reg; and Chartered Market Technician&reg; are trademarks of the CMT Association.</p></td></tr>
 <tr><td {px};padding-top:14px;padding-bottom:8px"><p style="margin:0;{T(13, "#a3a3a3", "400", 20)}">FinCoursa &middot; <a href="{home}" style="color:{LIME};text-decoration:underline">fincoursa.com</a> &middot; Questions? Reply to this email.</p></td></tr>
 <tr><td {px};padding-top:6px;padding-bottom:30px"><p style="margin:0;{T(12, "#8a8a8a", "400", 18)}">You are receiving this because you asked to hear about FinCoursa. <a href="{{{{unsubscribe_url}}}}" style="color:#8a8a8a;text-decoration:underline">Unsubscribe</a></p></td></tr>
 </table></td></tr></table></body></html>"""
@@ -76,8 +77,9 @@ $199
 
 Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass?utm_source=email&utm_medium=email&utm_campaign=masterclass-chart-analysis&utm_content={{tag}}
 
+Financial Advice Disclaimer: This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk, and past performance is not indicative of future results.
+
 FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT(R) and Chartered Market Technician(R) are trademarks of the CMT Association.
-This masterclass is for educational purposes only and is not investment or trading advice.
 Questions? Reply to this email.
 Unsubscribe: {{unsubscribe_url}}"""
 open("email/email-masterclass.html", "w").write(html)

@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
   const h = await b.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 4 / 3 });
   await h.goto('file://' + process.cwd() + '/ad-masterclass-portrait.html', { waitUntil: 'networkidle' });
   await h.evaluate(() => document.fonts.ready);
-  await h.screenshot({ path: 'email/hero-masterclass.jpg', type: 'jpeg', quality: 88, clip: { x: 0, y: 0, width: 1080, height: 664 } });
+  await h.screenshot({ path: 'email/hero-masterclass.jpg', type: 'jpeg', quality: 88, clip: { x: 0, y: 0, width: 1080, height: 648 } });
   // email previews (computer and phone)
   for (const [w, n] of [[760, 'desktop'], [390, 'phone']]) {
     const e = await b.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1 });
