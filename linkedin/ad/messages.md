@@ -115,7 +115,7 @@ Use v=masterclass-whatsapp, v=masterclass-linkedin etc. on the link.
 
 Live Masterclass: Chart Analysis & Technical Indicators
 
-Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level I curriculum.
+Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level 1 curriculum.
 
 Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events.
 
@@ -153,17 +153,17 @@ Preview text: A two-day live masterclass with Dean Rogers, CMT. 22 & 23 January 
 
 ---
 
-# Level II Live Masterclass: Chart Analysis & Technical Indicators (Dean Rogers, CMT)
+# Level 2 Live Masterclass: Chart Analysis & Technical Indicators (Dean Rogers, CMT)
 
-Image (whatsapp/): FinCoursa-Masterclass-Chart-Analysis-L2.jpg (white design, to tell it apart from Level I).
+Image (whatsapp/): FinCoursa-Masterclass-Chart-Analysis-L2.jpg (white design, to tell it apart from Level 1).
 Email design in Admin -> Emails: "Masterclass L2: Chart Analysis & Technical Indicators" (draft).
 Use v=masterclass-l2-whatsapp, v=masterclass-l2-linkedin etc. on the link.
 
 ## WhatsApp (send the image, paste this as the caption)
 
-Level II Live Masterclass: Chart Analysis & Technical Indicators
+Level 2 Live Masterclass: Chart Analysis & Technical Indicators
 
-Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level II curriculum.
+Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level 2 curriculum.
 
 Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events.
 
@@ -195,5 +195,5 @@ Disclaimer: This masterclass is for educational purposes only and does not const
 
 ## Email
 
-Subject: Level II Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
+Subject: Level 2 Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
 Preview text: A two-day live masterclass with Dean Rogers, CMT. 29 & 30 January 2027, $239.
