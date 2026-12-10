@@ -23,7 +23,7 @@ const S = '/tmp/claude-0/s/240450028880/scratchpad';
       const e = await b.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1 });
       const html = fs.readFileSync(`email/${a.email}.html`, 'utf8')
         .replace(new RegExp(`https://ifmpyoebramjefhpxqjl[^"]*/email/${a.hero}\\.jpg\\?r=\\d+`), 'file://' + process.cwd() + `/email/${a.hero}.jpg`)
-        .replace('{{note}}', '');
+        .replace('{{note}}', '').replace(/https:\/\/ifmpyoebramjefhpxqjl[^"]*\/email\/cnbc-arabia-logo\.png\?r=\d+/, 'file://' + process.cwd() + '/cnbc-arabia-logo.png');
       fs.writeFileSync(`${S}/em.html`, html);
       await e.goto(`file://${S}/em.html`);
       await e.screenshot({ path: `${S}/${a.email}-${n}.png`, fullPage: true });

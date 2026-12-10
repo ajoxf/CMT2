@@ -6,7 +6,7 @@ def sub(a, b, n=None):
     assert c >= 1 and (n is None or c == n), (a[:70], c)
     src = src.replace(a, b)
 # ---- content ----
-sub("REV = 10", "REV = 4")
+sub("REV = 11", "REV = 5")
 sub("chart-analysis-technical-indicators-masterclass?utm", "chart-analysis-technical-indicators-masterclass-l2?utm")
 sub("utm_campaign=masterclass-chart-analysis&", "utm_campaign=masterclass-chart-analysis-l2&")
 sub("hero-masterclass.jpg", "hero-masterclass-l2.jpg")
