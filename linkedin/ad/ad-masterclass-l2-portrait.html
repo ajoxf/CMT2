@@ -11,10 +11,11 @@
 
   .top { display:flex; justify-content:space-between; align-items:center; }
   .top .logo { height:36px; filter:invert(1); }
-  .top .ppp { height:112px; width:112px; margin:-28px 0 -48px; }
+  .top .ppp { height:100px; width:100px; margin:-26px 0 -38px; }
 
   /* presenter in a rounded dark card */
-  .card { position:absolute; right:72px; top:150px; width:404px; height:404px; border-radius:30px; overflow:hidden; background:#000 url(masterclass-presenter.jpg) 27% 0/auto 128%; box-shadow:0 24px 48px rgba(0,0,0,.18); }
+  .hero { margin-top:50px; display:grid; grid-template-columns:1fr 404px; gap:36px; }
+  .card { position:relative; width:404px; height:392px; border-radius:30px; overflow:hidden; background:#000 url(masterclass-presenter.jpg) 27% 0/auto 128%; box-shadow:0 24px 48px rgba(0,0,0,.18); }
   .card::after { content:""; position:absolute; inset:0; background:
       linear-gradient(90deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 22%),
       linear-gradient(180deg, rgba(0,0,0,0) 52%, rgba(0,0,0,.92) 80%, #000 100%); }
@@ -23,28 +24,28 @@
   .card .who span { display:block; margin-top:4px; font-size:17px; color:rgba(255,255,255,.8); }
   .card .lv { position:absolute; top:22px; left:22px; z-index:1; background:var(--lime); color:var(--ink); border-radius:999px; padding:8px 16px; font-size:15px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; }
 
-  .left { width:510px; }
-  .lockup { margin-top:54px; display:flex; align-items:stretch; gap:16px; line-height:1.1; }
+  .left { display:flex; flex-direction:column; justify-content:space-between; }
+  .lockup { margin-top:0; display:flex; align-items:stretch; gap:16px; line-height:1.1; }
   .lockup::before { content:""; width:6px; flex:none; border-radius:3px; background:var(--lime); }
   .lockup span { display:flex; flex-direction:column; gap:6px; }
   .lockup small { font-size:19px; font-weight:500; color:var(--soft); }
   .lockup b { font-size:25px; font-weight:700; white-space:nowrap; }
   .lockup em { font-style:normal; color:var(--olive); }
-  h1 { margin-top:24px; font-size:74px; font-weight:500; line-height:1.0; letter-spacing:-.045em; }
-  h1 em { font-style:normal; font-weight:700; background:var(--lime); padding:0 10px; margin-left:-6px; border-radius:10px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
-  .tag { margin-top:22px; font-size:31px; font-weight:700; letter-spacing:-.02em; }
+  h1 { font-size:76px; font-weight:500; line-height:1.02; letter-spacing:-.045em; }
+  h1 em { font-style:normal; font-weight:700; background:linear-gradient(180deg, transparent 60%, var(--lime) 60%, var(--lime) 92%, transparent 92%); }
+  .tag { margin-top:0; font-size:31px; font-weight:700; letter-spacing:-.02em; }
   .tag span { color:var(--olive); }
 
-  .bio { margin-top:68px; display:flex; gap:16px; font-size:18px; line-height:1.45; color:var(--soft); }
+  .bio { margin-top:28px; display:flex; gap:16px; font-size:18px; line-height:1.45; color:var(--soft); }
   .bio::before { content:""; width:4px; flex:none; border-radius:2px; background:var(--lime); }
   .bio b { color:var(--ink); font-weight:700; }
 
-  .inc { margin-top:20px; display:flex; justify-content:space-between; padding-top:18px; border-top:1px solid var(--line); }
+  .inc { margin-top:22px; display:grid; grid-template-columns:1fr 1fr; column-gap:14px; row-gap:10px; padding-top:18px; border-top:1px solid var(--line); }
   .inc div { display:flex; gap:10px; align-items:center; font-size:19px; color:var(--soft); white-space:nowrap; }
   .inc div::before { content:""; flex:none; width:9px; height:9px; border-radius:50%; background:var(--ink); box-shadow:0 0 0 3px var(--lime); }
   .inc b { color:var(--ink); font-weight:700; }
 
-  .cover { margin-top:22px; }
+  .cover { margin-top:20px; }
   .ck { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--olive); }
   .cg { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
   .ct { border-radius:18px; padding:18px 22px; background:var(--tile); border:1px solid var(--line); }
@@ -73,12 +74,13 @@
     <img class="ppp" src="ppp-badge.png" alt="CMT Association Participating Prep Provider">
   </div>
 
-  <div class="card"><div class="lv">Level II</div><div class="who"><b>Dean Rogers, CMT</b><span>President, Kase and Company, Inc.</span></div></div>
-
+  <div class="hero">
   <div class="left">
     <div class="lockup"><span><small>Chartered Market Technician (CMT)</small><b><em>Level II</em> &nbsp;·&nbsp; Two-Day Live Masterclass</b></span></div>
-    <h1>Chart Analysis &amp; Technical <em>Indicators</em></h1>
+    <h1>Chart Analysis<br>&amp; Technical<br><em>Indicators</em></h1>
     <div class="tag">Learn it. <span>Apply it.</span></div>
+  </div>
+  <div class="card"><div class="lv">Level II</div><div class="who"><b>Dean Rogers, CMT</b><span>President, Kase and Company, Inc.</span></div></div>
   </div>
 
   <div class="bio"><p><b>Your instructor:</b> 25+ years with Kase and Company, Inc., leading its research and market analysis, and primary author of its award-winning energy and metals forecasts. Featured by the Wall Street Journal, Bloomberg and Reuters; regular speaker at CMT Association events.</p></div>
