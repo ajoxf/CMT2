@@ -1,0 +1,114 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap">
+<style>
+  :root { --lime:#d6fd3b; --ink:#0a0a0a; --muted:rgba(255,255,255,.58); --soft:rgba(255,255,255,.80); --line:rgba(255,255,255,.14); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1080px; height:1350px; background:#000; font-family:"Satoshi",system-ui,sans-serif; color:#fff; overflow:hidden; }
+  .ad { position:relative; width:1080px; height:1350px; padding:52px 72px 44px; display:flex; flex-direction:column; }
+  .photo { position:absolute; top:0; right:-300px; width:960px; height:640px; background:url(masterclass-presenter.jpg) 0 0/cover; }
+  .photo::after { content:""; position:absolute; inset:-2px -2px -6px -2px; background:
+      linear-gradient(90deg, #000 0%, rgba(0,0,0,.9) 13%, rgba(0,0,0,.3) 26%, rgba(0,0,0,0) 38%),
+      linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 62%, rgba(0,0,0,.97) 80%, #000 86%); }
+  .edge { position:absolute; top:0; right:0; width:90px; height:640px; background:linear-gradient(270deg, rgba(0,0,0,.96) 0%, rgba(0,0,0,.85) 35%, rgba(0,0,0,0) 100%); }
+  .ad > *:not(.photo):not(.edge) { position:relative; }
+  .ad > .who.who { position:absolute; }
+
+  .top { display:flex; justify-content:space-between; align-items:center; }
+  .top img { height:36px; }
+  .top img.ppp { height:120px; width:120px; margin:-30px 0 -54px; filter:drop-shadow(0 6px 18px rgba(0,0,0,.6)); }
+  .live { display:flex; align-items:center; gap:12px; border:1.5px solid rgba(214,253,59,.55); border-radius:999px; padding:10px 20px; font-size:17px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:#fff; background:rgba(0,0,0,.45); }
+  .dot { width:10px; height:10px; border-radius:50%; background:var(--lime); box-shadow:0 0 0 6px rgba(214,253,59,.18), 0 0 18px rgba(214,253,59,.7); }
+
+  .lockup { margin-top:62px; display:flex; align-items:stretch; gap:16px; font-size:28px; font-weight:700; line-height:1.1; }
+  .lockup::before { content:""; width:6px; flex:none; border-radius:3px; background:var(--lime); }
+  .lockup span { display:flex; flex-direction:column; gap:5px; }
+  .lockup small { font-size:19px; font-weight:500; color:var(--soft); }
+  .lockup em { font-style:normal; color:var(--lime); }
+  h1 { margin-top:22px; font-size:82px; font-weight:500; line-height:.98; letter-spacing:-.045em; }
+  h1 em { font-style:normal; font-weight:700; color:var(--lime); }
+  .tag { margin-top:16px; font-size:32px; font-weight:700; letter-spacing:-.02em; color:#fff; }
+  .tag span { color:var(--lime); }
+
+  .who { position:absolute; right:72px; top:452px; text-align:right; }
+  .who b { display:block; font-size:30px; font-weight:700; letter-spacing:-.01em; }
+  .who span { display:block; margin-top:4px; font-size:19px; color:var(--soft); }
+
+  .bio { margin-top:30px; display:flex; gap:16px; font-size:18px; line-height:1.45; color:var(--soft); }
+  .bio::before { content:""; width:4px; flex:none; border-radius:2px; background:var(--lime); }
+  .bio b { color:#fff; font-weight:700; }
+  .inc { margin-top:24px; display:flex; justify-content:space-between; padding-top:24px; border-top:1px solid var(--line); }
+  .inc div { display:flex; gap:10px; align-items:center; font-size:19px; line-height:1.3; color:var(--soft); white-space:nowrap; }
+  .inc div::before { content:""; flex:none; width:9px; height:9px; border-radius:50%; background:var(--lime); }
+  .inc b { color:#fff; font-weight:700; }
+
+  .bonus { margin-top:40px; display:flex; align-items:center; gap:22px; border:1.5px solid rgba(214,253,59,.55); background:rgba(214,253,59,.06); border-radius:20px; padding:24px 28px; }
+  .bonus svg { flex:none; }
+  .bonus .k { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--lime); }
+  .bonus p { margin-top:5px; font-size:23px; font-weight:700; }
+
+  .bar { margin-top:auto; display:grid; grid-template-columns:1.25fr auto; gap:28px; align-items:center; padding:24px 30px; border:1px solid var(--line); border-radius:22px; background:rgba(255,255,255,.035); }
+  .when .k { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--lime); }
+  .when b { display:block; margin-top:6px; font-size:32px; font-weight:700; letter-spacing:-.02em; }
+  .when ul { list-style:none; margin-top:10px; display:grid; grid-template-columns:auto auto; gap:6px 28px; justify-content:start; }
+  .when li { position:relative; padding-left:16px; font-size:18px; line-height:1.35; color:var(--soft); white-space:nowrap; }
+  .when li::before { content:""; position:absolute; left:0; top:8px; width:6px; height:6px; border-radius:50%; background:var(--lime); }
+  .buy { text-align:center; }
+  .price { display:flex; align-items:baseline; justify-content:center; gap:10px; }
+  .price strong { font-size:64px; font-weight:900; letter-spacing:-.045em; line-height:1; }
+  .price i { font-style:normal; font-size:17px; color:var(--muted); }
+  .btn { display:block; margin-top:14px; background:var(--lime); color:var(--ink); border-radius:999px; padding:17px 36px; font-size:22px; font-weight:700; white-space:nowrap; text-decoration:none; }
+  .cover { margin-top:28px; }
+  .ck { font-size:14px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--lime); }
+  .cg { margin-top:14px; display:grid; grid-template-columns:1.12fr 1fr .88fr; gap:14px; }
+  .cg.two { grid-template-columns:1fr 1fr; }
+  .ct { border:1px solid var(--line); border-radius:18px; padding:18px 20px; background:rgba(255,255,255,.035); }
+  .ct.hl { border:1.5px solid rgba(214,253,59,.55); background:rgba(214,253,59,.06); }
+  .ct span { font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  .ct.hl span { color:var(--lime); }
+  .ct p { margin-top:6px; font-size:21px; font-weight:700; line-height:1.25; }
+  .ct ul { list-style:none; margin-top:10px; }
+  .ct li { position:relative; padding-left:16px; margin-top:5px; font-size:16.5px; line-height:1.3; color:var(--soft); }
+  .ct li::before { content:""; position:absolute; left:0; top:7px; width:6px; height:6px; border-radius:50%; background:var(--lime); }
+  .disc { margin-top:16px; font-size:14px; color:rgba(255,255,255,.62); line-height:1.5; }
+  .disc b { color:#fff; font-weight:700; }
+  .fine { margin-top:8px; font-size:13px; color:rgba(255,255,255,.4); line-height:1.5; }
+</style></head>
+<body><div class="ad">
+  <div class="photo"></div><div class="edge"></div>
+
+  <div class="top">
+    <img src="logo.png" alt="FinCoursa">
+    <img class="ppp" src="ppp-badge.png" alt="CMT Association Participating Prep Provider">
+  </div>
+
+  <div class="lockup"><span><small>Chartered Market Technician (CMT)</small><b><em>Level II</em> &nbsp;·&nbsp; Two-Day Live Masterclass</b></span></div>
+  <h1>Chart Analysis<br>&amp; Technical<br><em>Indicators</em></h1>
+  <div class="tag">Learn it. <span>Apply it.</span></div>
+
+  <div class="who"><b>Dean Rogers, CMT</b><span>President, Kase and Company, Inc.</span></div>
+
+  <div class="bio"><p><b>Your instructor:</b> 25+ years with Kase and Company, Inc., leading its research and market analysis, and primary author of its award-winning energy and metals forecasts. Featured by the Wall Street Journal, Bloomberg and Reuters; regular speaker at CMT Association events.</p></div>
+
+  <div class="inc">
+    <div><span><b>Live</b> Q&amp;A</span></div>
+    <div><span><b>Aligned</b> to CMT Level II</span></div>
+    <div><span><b>Recordings</b> on FinCoursa</span></div>
+    <div><span><b>WhatsApp</b> community</span></div>
+  </div>
+
+  <div class="cover">
+    <div class="ck">What we cover</div>
+    <div class="cg two">
+      <div class="ct"><span>CMT Level II section</span><p>Chart Pattern Analysis</p><ul><li>Classical Chart Patterns</li><li>Candlestick Patterns in the Real World</li><li>Candlestick Analysis in the Real World</li><li>Point-and-Figure Pattern Analysis</li></ul></div>
+      <div class="ct"><span>CMT Level II section</span><p>Technical Indicators</p><ul><li>Momentum and Indicator Interpretation Part 1</li><li>Momentum and Indicator Interpretation Part 2</li><li>Volume Weighted Average Price</li><li>Practical Applications of Bollinger Bands</li></ul></div>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="when"><div class="k">Live online &nbsp;·&nbsp; 3 hours each day</div><b>29 &amp; 30 January 2027</b><ul><li>9:30 am – 12:30 pm ET</li><li>6:30 – 9:30 pm GST</li><li>2:30 – 5:30 pm UK</li><li>8:00 – 11:00 pm IST</li></ul></div>
+    <div class="buy"><div class="price"><strong>$199</strong></div><a class="btn" href="https://fincoursa.com">Register Now &rarr;</a></div>
+  </div>
+  <div class="disc"><b>Financial Advice Disclaimer:</b> This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk, and past performance is not indicative of future results.</div>
+  <div class="fine">FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT® and Chartered Market Technician® are trademarks of the CMT Association.</div>
+</div></body></html>

@@ -1,6 +1,6 @@
 """Email design: Live Masterclass, Chart Analysis & Technical Indicators (Dean Rogers, CMT). Hero image + live text."""
 U = "https://ifmpyoebramjefhpxqjl.supabase.co/storage/v1/object/public/course-images/site/ads/email"
-REV = 6
+REV = 7
 LIME = "#d6fd3b"
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased"
 def T(size, color="#ffffff", weight="400", lh=None, extra=""):
@@ -46,6 +46,7 @@ html = f"""<!DOCTYPE html><html><head><meta charset="UTF-8"><meta http-equiv="X-
 <table role="presentation" width="720" cellpadding="0" cellspacing="0" border="0" bgcolor="#000000" style="width:100%;max-width:720px;background-color:#000000">
 <tr><td><a href="{course}" target="_blank" style="display:block"><img src="{U}/hero-masterclass.jpg?r={REV}" width="720" alt="Live Masterclass: Chart Analysis &amp; Technical Indicators with Dean Rogers, CMT" border="0" style="display:block;width:100%;max-width:720px;height:auto;border:0"></a></td></tr>
 {{{{note}}}}<tr><td {px};padding-top:22px"><p class="lead" style="margin:0;{T(19, "#d4d4d4", "400", 29)}">Join {b}Dean Rogers, CMT</strong>, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level I curriculum: Chart Pattern Analysis and Technical Indicators.</p></td></tr>
+<tr><td {px};padding-top:18px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td width="4" bgcolor="{LIME}" style="background-color:{LIME};border-radius:2px;font-size:0;line-height:0">&nbsp;</td><td style="padding-left:14px"><p style="margin:0;{T(15, "#bdbdbd", "400", 23)}">{b}Your instructor:</strong> Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events.</p></td></tr></table></td></tr>
 <tr><td {px};padding-top:26px"><p style="margin:0 0 12px 0;{T(12, LIME, "700", 16, "letter-spacing:1.6px;text-transform:uppercase")}">What's Included</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{ITEMS}</table></td></tr>
 <tr><td {px};padding-top:14px"><p style="margin:0 0 12px 0;{T(12, LIME, "700", 16, "letter-spacing:1.6px;text-transform:uppercase")}">What We Cover</p>{COVER}</td></tr>
@@ -61,6 +62,8 @@ text = """Live Masterclass: Chart Analysis & Technical Indicators
 {{note_text}}
 
 Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level I curriculum: Chart Pattern Analysis and Technical Indicators.
+
+Your instructor: Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events.
 
 What's included
 - Live sessions with Q&A
