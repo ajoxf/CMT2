@@ -118,13 +118,26 @@ Live Masterclass: Chart Analysis & Technical Indicators
 Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level I curriculum.
 
 What we cover
-- Chart Pattern Analysis
-- Technical Indicators
-- Bonus section: the Fibonacci Sequence and the Golden Ratio
+Chart Pattern Analysis
+- Classical Chart Patterns
+- Introduction to Candlesticks
+- Introduction to Candlestick Patterns
+- Basics of Point-and-Figure Charting
+
+Technical Indicators
+- Moving Averages
+- Technical Indicator Construction
+- Introduction to Bollinger Bands
+
+Bonus section: the Fibonacci Sequence and the Golden Ratio
 
 Live sessions with Q&A, recordings on FinCoursa and a study community on WhatsApp.
 
-22 & 23 January 2027, 9:30 am ET / 2:30 pm UK / 6:30 pm GST / 8:00 pm IST (3 hours each day)
+Live online, 22 & 23 January 2027 (3 hours each day)
+- 9:30 am - 12:30 pm ET
+- 2:30 - 5:30 pm UK
+- 6:30 - 9:30 pm GST
+- 8:00 - 11:00 pm IST
 $199
 
 Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass?v=masterclass-whatsapp

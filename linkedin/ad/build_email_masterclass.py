@@ -1,6 +1,6 @@
 """Email design: Live Masterclass, Chart Analysis & Technical Indicators (Dean Rogers, CMT). Hero image + live text."""
 U = "https://ifmpyoebramjefhpxqjl.supabase.co/storage/v1/object/public/course-images/site/ads/email"
-REV = 5
+REV = 6
 LIME = "#d6fd3b"
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased"
 def T(size, color="#ffffff", weight="400", lh=None, extra=""):
@@ -21,18 +21,21 @@ def col(width, inner, gap=True):
 WHEN = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="#111111" style="background-color:#111111;border:1px solid #2e2e2e;border-radius:16px;padding:20px 20px 20px 22px">'
         f'<p style="margin:0;{T(11, LIME, "700", 15, "letter-spacing:1.4px;text-transform:uppercase")}">Live online</p>'
         f'<p style="margin:6px 0 0 0;{T(22, "#ffffff", "700", 28)}">22 &amp; 23 January 2027</p>'
-        f'<p style="margin:8px 0 0 0;{T(14, "#bdbdbd", "400", 21)}">9:30 am ET &middot; 2:30 pm UK<br>6:30 pm GST &middot; 8:00 pm IST<br>3 hours each day</p></td></tr></table>')
+        + "".join(f'<p style="margin:6px 0 0 0;{T(14, "#cfcfcf", "400", 20)}"><span style="color:{LIME}">&#8226;</span>&nbsp; {x}</p>' for x in ("9:30 am &ndash; 12:30 pm ET", "2:30 &ndash; 5:30 pm UK", "6:30 &ndash; 9:30 pm GST", "8:00 &ndash; 11:00 pm IST"))
+        + f'<p style="margin:8px 0 0 0;{T(13, "#a3a3a3", "400", 19)}">3 hours each day</p></td></tr></table>')
 PRICE = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{LIME}" style="background-color:{LIME};border-radius:16px;padding:20px 20px 20px 22px">'
          f'<p style="margin:0;{T(11, "#3a4a00", "700", 15, "letter-spacing:1.4px;text-transform:uppercase")}">Two-day masterclass</p>'
          f'<p class="price" style="margin:6px 0 0 0;{T(46, "#0a0a0a", "800", 50, "letter-spacing:-1.8px")}">$199</p>'
          f'<p style="margin:8px 0 0 0;{T(14, "#3a4a00", "500", 21)}">Both live sessions, the recordings and the study community.</p></td></tr></table>')
-def topic(label, name, hl=False):
+def topic(label, name, hl=False, pts=()):
     bc = "rgba(214,253,59,.55)" if hl else "#2e2e2e"; bg = "#141a00" if hl else "#111111"; lc = LIME if hl else "#a3a3a3"
     return (f'<tr><td style="padding-bottom:10px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{bg}" style="background-color:{bg};border:1px solid {bc};border-radius:14px;padding:14px 18px">'
             f'<p style="margin:0;{T(11, lc, "700", 15, "letter-spacing:1.4px;text-transform:uppercase")}">{label}</p>'
-            f'<p style="margin:4px 0 0 0;{T(17, "#ffffff", "600", 24)}">{name}</p></td></tr></table></td></tr>')
+            f'<p style="margin:4px 0 0 0;{T(17, "#ffffff", "600", 24)}">{name}</p>'
+            + "".join(f'<p style="margin:6px 0 0 0;{T(15, "#cfcfcf", "400", 21)}"><span style="color:{LIME}">&#8226;</span>&nbsp; {x}</p>' for x in pts)
+            + '</td></tr></table></td></tr>')
 COVER = ('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">'
-         + topic("CMT Level I section", "Chart Pattern Analysis") + topic("CMT Level I section", "Technical Indicators")
+         + topic("CMT Level I section", "Chart Pattern Analysis", pts=("Classical Chart Patterns", "Introduction to Candlesticks", "Introduction to Candlestick Patterns", "Basics of Point-and-Figure Charting")) + topic("CMT Level I section", "Technical Indicators", pts=("Moving Averages", "Technical Indicator Construction", "Introduction to Bollinger Bands"))
          + topic("Bonus section", "The Fibonacci Sequence and the Golden Ratio", True) + '</table>')
 ROW = ('<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><![endif]-->'
        + col(320, WHEN) + col(320, PRICE, gap=False) + '<!--[if mso]></tr></table><![endif]-->')
@@ -66,12 +69,22 @@ What's included
 - Study community on WhatsApp for continued learning
 
 What we cover
-- CMT Level I section: Chart Pattern Analysis
-- CMT Level I section: Technical Indicators
-- Bonus section: The Fibonacci Sequence and the Golden Ratio
+Chart Pattern Analysis (CMT Level I section)
+- Classical Chart Patterns
+- Introduction to Candlesticks
+- Introduction to Candlestick Patterns
+- Basics of Point-and-Figure Charting
+Technical Indicators (CMT Level I section)
+- Moving Averages
+- Technical Indicator Construction
+- Introduction to Bollinger Bands
+Bonus section: The Fibonacci Sequence and the Golden Ratio
 
-Live online: 22 & 23 January 2027
-9:30 am ET / 2:30 pm UK / 6:30 pm GST / 8:00 pm IST, 3 hours each day
+Live online: 22 & 23 January 2027, 3 hours each day
+- 9:30 am - 12:30 pm ET
+- 2:30 - 5:30 pm UK
+- 6:30 - 9:30 pm GST
+- 8:00 - 11:00 pm IST
 
 $199
 
