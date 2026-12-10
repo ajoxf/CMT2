@@ -1,6 +1,6 @@
 """Email design: Live Masterclass, Chart Analysis & Technical Indicators (Dean Rogers, CMT). Hero image + live text."""
 U = "https://ifmpyoebramjefhpxqjl.supabase.co/storage/v1/object/public/course-images/site/ads/email"
-REV = 4
+REV = 5
 LIME = "#d6fd3b"
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased"
 def T(size, color="#ffffff", weight="400", lh=None, extra=""):
