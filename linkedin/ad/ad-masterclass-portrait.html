@@ -6,9 +6,9 @@
   * { box-sizing:border-box; margin:0; padding:0; }
   body { width:1080px; height:1350px; background:#000; font-family:"Satoshi",system-ui,sans-serif; color:#fff; overflow:hidden; }
   .ad { position:relative; width:1080px; height:1350px; padding:52px 72px 44px; display:flex; flex-direction:column; }
-  .photo { position:absolute; top:0; right:-300px; width:960px; height:640px; background:url(masterclass-presenter.jpg) 0 0/cover; }
+  .photo { position:absolute; top:0; right:0; width:600px; height:640px; background:url(masterclass-presenter-l1.jpg) 50% 0/cover; }
   .photo::after { content:""; position:absolute; inset:-2px -2px -6px -2px; background:
-      linear-gradient(90deg, #000 0%, rgba(0,0,0,.9) 13%, rgba(0,0,0,.3) 26%, rgba(0,0,0,0) 38%),
+      linear-gradient(90deg, #000 0%, rgba(0,0,0,.85) 12%, rgba(0,0,0,.25) 30%, rgba(0,0,0,0) 42%),
       linear-gradient(180deg, rgba(0,0,0,.75) 0%, rgba(0,0,0,0) 18%, rgba(0,0,0,0) 62%, rgba(0,0,0,.97) 80%, #000 86%); }
   .edge { position:absolute; top:0; right:0; width:90px; height:640px; background:linear-gradient(270deg, rgba(0,0,0,.96) 0%, rgba(0,0,0,.85) 35%, rgba(0,0,0,0) 100%); }
   .ad > *:not(.photo):not(.edge) { position:relative; }
@@ -74,7 +74,7 @@
   .fine { margin-top:8px; font-size:13px; color:rgba(255,255,255,.4); line-height:1.5; }
 </style></head>
 <body><div class="ad">
-  <div class="photo"></div><div class="edge"></div>
+  <div class="photo"></div>
 
   <div class="top">
     <img src="logo.png" alt="FinCoursa">
