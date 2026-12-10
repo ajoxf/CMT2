@@ -150,3 +150,50 @@ Disclaimer: This masterclass is for educational purposes only and does not const
 
 Subject: Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
 Preview text: A two-day live masterclass with Dean Rogers, CMT. 22 & 23 January 2027, $199.
+
+---
+
+# Level II Live Masterclass: Chart Analysis & Technical Indicators (Dean Rogers, CMT)
+
+Image (whatsapp/): FinCoursa-Masterclass-Chart-Analysis-L2.jpg (white design, to tell it apart from Level I).
+Email design in Admin -> Emails: "Masterclass L2: Chart Analysis & Technical Indicators" (draft).
+Use v=masterclass-l2-whatsapp, v=masterclass-l2-linkedin etc. on the link.
+
+## WhatsApp (send the image, paste this as the caption)
+
+Level II Live Masterclass: Chart Analysis & Technical Indicators
+
+Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level II curriculum.
+
+Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events.
+
+What we cover
+Chart Pattern Analysis
+- Classical Chart Patterns
+- Candlestick Patterns in the Real World
+- Candlestick Analysis in the Real World
+- Point-and-Figure Pattern Analysis
+
+Technical Indicators
+- Momentum and Indicator Interpretation Part 1
+- Momentum and Indicator Interpretation Part 2
+- Volume Weighted Average Price
+- Practical Applications of Bollinger Bands
+
+Live sessions with Q&A, recordings on FinCoursa and a study community on WhatsApp.
+
+Live online, 29 & 30 January 2027 (3 hours each day)
+- 9:30 am - 12:30 pm ET
+- 2:30 - 5:30 pm UK
+- 6:30 - 9:30 pm GST
+- 8:00 - 11:00 pm IST
+$239
+
+Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass-l2?v=masterclass-l2-whatsapp
+
+Disclaimer: This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk.
+
+## Email
+
+Subject: Level II Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
+Preview text: A two-day live masterclass with Dean Rogers, CMT. 29 & 30 January 2027, $239.
