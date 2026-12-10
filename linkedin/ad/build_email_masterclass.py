@@ -1,6 +1,6 @@
 """Email design: Live Masterclass, Chart Analysis & Technical Indicators (Dean Rogers, CMT). Hero image + live text."""
 U = "https://ifmpyoebramjefhpxqjl.supabase.co/storage/v1/object/public/course-images/site/ads/email"
-REV = 8
+REV = 9
 LIME = "#d6fd3b"
 FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased"
 def T(size, color="#ffffff", weight="400", lh=None, extra=""):
@@ -13,7 +13,7 @@ b = "<strong style='color:#ffffff;font-weight:600'>"
 def item(bold, rest):
     return (f'<tr><td width="22" valign="top" style="padding-top:9px"><div style="width:9px;height:9px;border-radius:5px;background-color:{LIME};font-size:0;line-height:0">&nbsp;</div></td>'
             f'<td style="padding:0 0 10px 0;{T(16, "#cfcfcf", "400", 26)}">{b}{bold}</strong> {rest}</td></tr>')
-ITEMS = "".join(item(*x) for x in [("Live sessions", "with Q&amp;A"), ("Aligned", "to CMT Level 1"), ("Recordings", "on FinCoursa"), ("Study community", "on WhatsApp for continued learning")])
+ITEMS = "".join(item(*x) for x in [("Live sessions", "with Q&amp;A"), ("Aligned", "to CMT Level 1"), ("Recordings", "on FinCoursa"), ("Access", "to WhatsApp Community for continued learning")])
 def col(width, inner, gap=True):
     g = 'class="gap" style="padding-right:12px;padding-bottom:12px"' if gap else 'style="padding-right:0;padding-bottom:12px"'
     return (f'<!--[if mso]><td width="{width}" valign="top"><![endif]--><div class="col" style="display:inline-block;width:100%;max-width:{width}px;vertical-align:top">'
@@ -26,7 +26,7 @@ WHEN = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0
 PRICE = (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{LIME}" style="background-color:{LIME};border-radius:16px;padding:20px 20px 20px 22px">'
          f'<p style="margin:0;{T(11, "#3a4a00", "700", 15, "letter-spacing:1.4px;text-transform:uppercase")}">Two-day masterclass</p>'
          f'<p class="price" style="margin:6px 0 0 0;{T(46, "#0a0a0a", "800", 50, "letter-spacing:-1.8px")}">$199</p>'
-         f'<p style="margin:8px 0 0 0;{T(14, "#3a4a00", "500", 21)}">Both live sessions, the recordings and the study community.</p></td></tr></table>')
+         f'<p style="margin:8px 0 0 0;{T(14, "#3a4a00", "500", 21)}">Both live sessions, the recordings and access to the WhatsApp Community.</p></td></tr></table>')
 def topic(label, name, hl=False, pts=()):
     bc = "rgba(214,253,59,.55)" if hl else "#2e2e2e"; bg = "#141a00" if hl else "#111111"; lc = LIME if hl else "#a3a3a3"
     return (f'<tr><td style="padding-bottom:10px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="{bg}" style="background-color:{bg};border:1px solid {bc};border-radius:14px;padding:14px 18px">'
@@ -69,7 +69,7 @@ What's included
 - Live sessions with Q&A
 - Aligned to CMT Level 1
 - Recordings on FinCoursa
-- Study community on WhatsApp for continued learning
+- Access to WhatsApp Community for continued learning
 
 What we cover
 Chart Pattern Analysis (CMT Level 1 section)

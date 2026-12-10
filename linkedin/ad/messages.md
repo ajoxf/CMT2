@@ -133,7 +133,7 @@ Technical Indicators
 
 Bonus section: the Fibonacci Sequence and the Golden Ratio
 
-Live sessions with Q&A, recordings on FinCoursa and a study community on WhatsApp.
+Live sessions with Q&A, recordings on FinCoursa and access to the WhatsApp Community.
 
 Live online, 22 & 23 January 2027 (3 hours each day)
 - 9:30 am - 12:30 pm ET
@@ -180,7 +180,7 @@ Technical Indicators
 - Volume Weighted Average Price
 - Practical Applications of Bollinger Bands
 
-Live sessions with Q&A, recordings on FinCoursa and a study community on WhatsApp.
+Live sessions with Q&A, recordings on FinCoursa and access to the WhatsApp Community.
 
 Live online, 29 & 30 January 2027 (3 hours each day)
 - 9:30 am - 12:30 pm ET
