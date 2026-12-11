@@ -144,7 +144,7 @@ $199
 
 Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass?v=masterclass-whatsapp
 
-Disclaimer: This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk.
+Disclaimer: All views, thoughts and teaching in this masterclass are solely those of the instructor and do not constitute financial advice. FinCoursa is solely an aggregator platform for educational content. Trading involves risk.
 
 ## Email
 
@@ -191,7 +191,7 @@ $239
 
 Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass-l2?v=masterclass-l2-whatsapp
 
-Disclaimer: This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk.
+Disclaimer: All views, thoughts and teaching in this masterclass are solely those of the instructor and do not constitute financial advice. FinCoursa is solely an aggregator platform for educational content. Trading involves risk.
 
 ## Email
 

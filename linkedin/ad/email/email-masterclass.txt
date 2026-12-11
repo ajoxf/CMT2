@@ -34,7 +34,7 @@ $199
 
 Register: https://fincoursa.com/courses/chart-analysis-technical-indicators-masterclass?utm_source=email&utm_medium=email&utm_campaign=masterclass-chart-analysis&utm_content={{tag}}
 
-Financial Advice Disclaimer: This masterclass is for educational purposes only and does not constitute financial, investment or trading advice. Trading involves risk, and past performance is not indicative of future results.
+Financial Advice Disclaimer: All views, thoughts and teaching in this masterclass are solely those of the instructor and do not, at any point, constitute financial advice. FinCoursa is solely an aggregator platform for educational content. Trading involves risk, and past performance is not indicative of future results.
 
 FinCoursa is a CMT Association Participating Prep Provider. This does not imply endorsement, authorisation, accreditation or exclusivity by the CMT Association. CMT(R) and Chartered Market Technician(R) are trademarks of the CMT Association.
 Questions? Reply to this email.
