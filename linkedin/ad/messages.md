@@ -117,7 +117,7 @@ Live Masterclass: Chart Analysis & Technical Indicators
 
 Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level 1 curriculum.
 
-Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events. As featured on CNBC Arabia.
+Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events. Featured on CNBC Arabia.
 
 What we cover
 Chart Pattern Analysis
@@ -165,7 +165,7 @@ Level 2 Live Masterclass: Chart Analysis & Technical Indicators
 
 Join Dean Rogers, CMT, President of Kase and Company, Inc., for a two-day live masterclass covering two sections of the Chartered Market Technician (CMT) Level 2 curriculum.
 
-Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events. As featured on CNBC Arabia.
+Dean has 25+ years with Kase and Company, Inc., leading its research and market analysis, and is the primary author of its award-winning energy and metals forecasts. His analysis has been featured by the Wall Street Journal, Bloomberg and Reuters, and he is a regular speaker at CMT Association events. Featured on CNBC Arabia.
 
 What we cover
 Chart Pattern Analysis
