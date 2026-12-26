@@ -57,11 +57,14 @@
   const ty = T0 + rows * rowH;
   el(t, 'rect', { x: cx - 22, y: ty + 2, width: 44, height: 40, rx: 4, fill: 'rgba(255,255,255,.06)', stroke: 'rgba(255,255,255,.3)', 'stroke-width': 2 });
   el(t, 'line', { x1: 40, x2: 660, y1: ty + 44, y2: ty + 44, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 2 });
-  // star
-  const st = [], R = 34, ri = 14, sy = T0 - 50;
-  for (let k = 0; k < 10; k++) { const a = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? ri : R; st.push([cx + rr*Math.cos(a), sy + rr*Math.sin(a)]); }
-  el(t, 'circle', { cx, cy: sy, r: 58, fill: 'rgba(214,253,59,.16)' });
-  el(t, 'polygon', { points: st.map(p => p.join(',')).join(' '), fill: '#d6fd3b' });
+  // santa hat on the top of the tree
+  const HAT = location.search.includes('lime') ? ['#d6fd3b', '#b9e01f'] : ['#e0312f', '#b5201f'];
+  const hb = T0 + 38;
+  const hg = el(t, 'g', { transform: `rotate(-10 ${cx} ${hb+5})` });
+  el(hg, 'path', { d: `M${cx-52},${hb} C${cx-44},${hb-70} ${cx-6},${hb-118} ${cx+46},${hb-112} C${cx+86},${hb-108} ${cx+104},${hb-78} ${cx+110},${hb-44} C${cx+82},${hb-72} ${cx+56},${hb-78} ${cx+40},${hb-66} C${cx+46},${hb-40} ${cx+50},${hb-18} ${cx+52},${hb} Z`, fill: HAT[0] });
+  el(hg, 'path', { d: `M${cx+10},${hb-104} C${cx+46},${hb-100} ${cx+40},${hb-50} ${cx+52},${hb} L${cx+30},${hb} C${cx+24},${hb-50} ${cx+30},${hb-84} ${cx+10},${hb-104} Z`, fill: HAT[1], opacity: .55 });
+  el(hg, 'rect', { x: cx - 64, y: hb - 10, width: 128, height: 30, rx: 15, fill: '#fff' });
+  el(hg, 'circle', { cx: cx + 112, cy: hb - 38, r: 18, fill: '#fff' });
   }
   const t2 = document.getElementById('tree');
   const star = (g, x, y, R, f) => { const q = []; for (let k = 0; k < 10; k++) { const a = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? R*.42 : R; q.push((x + rr*Math.cos(a)).toFixed(1) + ',' + (y + rr*Math.sin(a)).toFixed(1)); } el(g, 'polygon', { points: q.join(' '), fill: f }); };
