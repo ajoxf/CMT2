@@ -57,14 +57,22 @@
   const ty = T0 + rows * rowH;
   el(t, 'rect', { x: cx - 22, y: ty + 2, width: 44, height: 40, rx: 4, fill: 'rgba(255,255,255,.06)', stroke: 'rgba(255,255,255,.3)', 'stroke-width': 2 });
   el(t, 'line', { x1: 40, x2: 660, y1: ty + 44, y2: ty + 44, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 2 });
-  // santa hat on the top of the tree
-  const HAT = location.search.includes('lime') ? ['#d6fd3b', '#b9e01f'] : ['#e0312f', '#b5201f'];
-  const hb = T0 + 38;
-  const hg = el(t, 'g', { transform: `rotate(-10 ${cx} ${hb+5})` });
-  el(hg, 'path', { d: `M${cx-52},${hb} C${cx-44},${hb-70} ${cx-6},${hb-118} ${cx+46},${hb-112} C${cx+86},${hb-108} ${cx+104},${hb-78} ${cx+110},${hb-44} C${cx+82},${hb-72} ${cx+56},${hb-78} ${cx+40},${hb-66} C${cx+46},${hb-40} ${cx+50},${hb-18} ${cx+52},${hb} Z`, fill: HAT[0] });
-  el(hg, 'path', { d: `M${cx+10},${hb-104} C${cx+46},${hb-100} ${cx+40},${hb-50} ${cx+52},${hb} L${cx+30},${hb} C${cx+24},${hb-50} ${cx+30},${hb-84} ${cx+10},${hb-104} Z`, fill: HAT[1], opacity: .55 });
-  el(hg, 'rect', { x: cx - 64, y: hb - 10, width: 128, height: 30, rx: 15, fill: '#fff' });
-  el(hg, 'circle', { cx: cx + 112, cy: hb - 38, r: 18, fill: '#fff' });
+  // santa hat: floppy, tilted, fluffy trim
+  const HAT = location.search.includes('lime') ? ['#d6fd3b', '#a9cf14', '#e9ff86'] : ['#e3342f', '#a81d1c', '#f2665f'];
+  const hb = T0 + 46, hx = cx - 6;
+  const hg = el(t, 'g', { transform: `rotate(-17 ${hx} ${hb})` });
+  el(hg, 'path', { d: `M${hx-58},${hb} C${hx-62},${hb-72} ${hx-24},${hb-132} ${hx+30},${hb-130} C${hx+84},${hb-128} ${hx+122},${hb-92} ${hx+134},${hb-30} C${hx+112},${hb-68} ${hx+84},${hb-84} ${hx+64},${hb-72} C${hx+58},${hb-48} ${hx+58},${hb-22} ${hx+56},${hb} Z`, fill: HAT[0] });
+  // fold shadow and highlight
+  el(hg, 'path', { d: `M${hx+64},${hb-72} C${hx+84},${hb-84} ${hx+112},${hb-68} ${hx+134},${hb-30} C${hx+104},${hb-56} ${hx+82},${hb-62} ${hx+66},${hb-52} Z`, fill: HAT[1] });
+  el(hg, 'path', { d: `M${hx+40},${hb-2} C${hx+44},${hb-40} ${hx+52},${hb-66} ${hx+64},${hb-72} C${hx+58},${hb-46} ${hx+58},${hb-22} ${hx+56},${hb} Z`, fill: HAT[1], opacity: .7 });
+  el(hg, 'path', { d: `M${hx-40},${hb-10} C${hx-40},${hb-64} ${hx-12},${hb-108} ${hx+24},${hb-116} C${hx-2},${hb-96} ${hx-22},${hb-60} ${hx-26},${hb-10} Z`, fill: HAT[2], opacity: .55 });
+  // fluffy brim
+  for (let x = hx - 70, k = 0; x <= hx + 70; x += 10, k++) el(hg, 'circle', { cx: x, cy: hb + 8 + (k % 2 ? 3 : -2), r: 14 + (k % 3), fill: '#e6e6e6' });
+  for (let x = hx - 70, k = 0; x <= hx + 70; x += 10, k++) el(hg, 'circle', { cx: x, cy: hb + 4 + (k % 2 ? 2 : -3), r: 13 + (k % 3), fill: '#fff' });
+  // fluffy pompom
+  const px = hx + 138, py = hb - 26;
+  el(hg, 'circle', { cx: px + 3, cy: py + 4, r: 24, fill: '#dcdcdc' });
+  [[0,0,20],[-12,-8,12],[12,-9,12],[-13,8,12],[12,9,12],[0,-15,11],[0,15,11]].forEach(([dx, dy, rr]) => el(hg, 'circle', { cx: px + dx, cy: py + dy, r: rr, fill: '#fff' }));
   }
   const t2 = document.getElementById('tree');
   const star = (g, x, y, R, f) => { const q = []; for (let k = 0; k < 10; k++) { const a = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? R*.42 : R; q.push((x + rr*Math.cos(a)).toFixed(1) + ',' + (y + rr*Math.sin(a)).toFixed(1)); } el(g, 'polygon', { points: q.join(' '), fill: f }); };
