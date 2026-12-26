@@ -48,9 +48,9 @@
     const n = 1 + i * 2, y = T0 + i * rowH, w = n * cw + (n - 1) * gap, x0 = cx - w / 2;
     for (let j = 0; j < n; j++) {
       const x = x0 + j * (cw + gap), up = r() > 0.22, h = 22 + r() * 18, by = y + (rowH - h) / 2 - 4;
-      const col = up ? '#d6fd3b' : 'rgba(255,255,255,.85)';
+      const RG = location.search.includes('rg'); const col = up ? (RG ? '#2ecc71' : '#d6fd3b') : (RG ? '#ff4d4d' : 'rgba(255,255,255,.85)');
       el(t, 'line', { x1: x + cw/2, x2: x + cw/2, y1: by - 6 - r()*5, y2: by + h + 6 + r()*5, stroke: col, 'stroke-width': 2, opacity: .9 });
-      el(t, 'rect', { x, y: by, width: cw, height: h, rx: 2.5, fill: up ? col : '#000', stroke: col, 'stroke-width': 2 });
+      el(t, 'rect', { x, y: by, width: cw, height: h, rx: 2.5, fill: (up || RG) ? col : '#000', stroke: col, 'stroke-width': 2 });
     }
   }
   // trunk
