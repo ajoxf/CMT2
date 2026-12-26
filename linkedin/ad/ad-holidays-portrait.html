@@ -1,0 +1,64 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap">
+<style>
+  :root { --lime:#d6fd3b; --soft:rgba(255,255,255,.80); --muted:rgba(255,255,255,.55); --line:rgba(255,255,255,.14); }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1080px; height:1350px; background:#000; font-family:"Satoshi",system-ui,sans-serif; color:#fff; overflow:hidden; }
+  .ad { position:relative; width:1080px; height:1350px; padding:56px 72px 52px; display:flex; flex-direction:column; align-items:center; text-align:center;
+        background:radial-gradient(ellipse 70% 45% at 50% 44%, rgba(214,253,59,.10), rgba(0,0,0,0) 70%), #000; }
+  #snow { position:absolute; inset:0; }
+  .ad > *:not(#snow) { position:relative; }
+  .top { width:100%; display:flex; justify-content:space-between; align-items:center; }
+  .top img { height:36px; }
+  .pill { font-size:16px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
+  .tree { margin-top:20px; }
+  .k { margin-top:18px; font-size:17px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--lime); }
+  h1 { margin-top:14px; font-size:112px; font-weight:500; line-height:.95; letter-spacing:-.05em; }
+  h1 em { font-style:normal; font-weight:700; color:var(--lime); }
+  .sub { margin-top:22px; font-size:34px; font-weight:700; letter-spacing:-.02em; }
+  .sub span { color:var(--lime); }
+  p.msg { margin-top:22px; max-width:760px; font-size:22px; line-height:1.5; color:var(--soft); }
+  .foot { margin-top:auto; width:100%; display:flex; justify-content:space-between; align-items:center; padding-top:24px; border-top:1px solid var(--line); font-size:20px; color:var(--muted); }
+  .foot b { color:#fff; font-weight:700; }
+</style></head>
+<body><div class="ad">
+  <svg id="snow" width="1080" height="1350"></svg>
+  <div class="top"><img src="logo.png" alt="FinCoursa"><div class="pill">Season's Greetings</div></div>
+  <svg class="tree" id="tree" width="700" height="660" viewBox="0 0 700 660"></svg>
+  <div class="k">From All of Us at FinCoursa</div>
+  <h1>Happy <em>Holidays</em></h1>
+  <div class="sub">Wishing You a <span>Bullish</span> New Year</div>
+  <p class="msg">Thank you for learning with us this year. May 2027 bring higher highs, steady trends and every goal within reach.</p>
+  <div class="foot"><span><b>fincoursa.com</b></span><span>See You in 2027</span></div>
+</div>
+<script>
+  // seeded random
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (p, n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
+  // snow dots
+  const snow = document.getElementById('snow');
+  for (let i = 0; i < 110; i++) el(snow, 'circle', { cx: r()*1080, cy: r()*1350, r: (0.8 + r()*2.2).toFixed(1), fill: '#fff', opacity: (0.08 + r()*0.28).toFixed(2) });
+  // candlestick tree
+  const t = document.getElementById('tree'), cx = 350, rows = 9, T0 = 120, rowH = 54, cw = 18, gap = 13;
+  for (let i = 0; i < rows; i++) {
+    const n = 1 + i * 2, y = T0 + i * rowH, w = n * cw + (n - 1) * gap, x0 = cx - w / 2;
+    for (let j = 0; j < n; j++) {
+      const x = x0 + j * (cw + gap), up = r() > 0.22, h = 22 + r() * 18, by = y + (rowH - h) / 2 - 4;
+      const col = up ? '#d6fd3b' : 'rgba(255,255,255,.85)';
+      el(t, 'line', { x1: x + cw/2, x2: x + cw/2, y1: by - 6 - r()*5, y2: by + h + 6 + r()*5, stroke: col, 'stroke-width': 2, opacity: .9 });
+      el(t, 'rect', { x, y: by, width: cw, height: h, rx: 2.5, fill: up ? col : '#000', stroke: col, 'stroke-width': 2 });
+    }
+  }
+  // trunk
+  const ty = T0 + rows * rowH;
+  el(t, 'rect', { x: cx - 22, y: ty + 2, width: 44, height: 40, rx: 4, fill: 'rgba(255,255,255,.06)', stroke: 'rgba(255,255,255,.3)', 'stroke-width': 2 });
+  el(t, 'line', { x1: 40, x2: 660, y1: ty + 44, y2: ty + 44, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 2 });
+  // star
+  const st = [], R = 34, ri = 14, sy = T0 - 50;
+  for (let k = 0; k < 10; k++) { const a = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? ri : R; st.push([cx + rr*Math.cos(a), sy + rr*Math.sin(a)]); }
+  el(t, 'circle', { cx, cy: sy, r: 58, fill: 'rgba(214,253,59,.16)' });
+  el(t, 'polygon', { points: st.map(p => p.join(',')).join(' '), fill: '#d6fd3b' });
+</script>
+</body></html>
