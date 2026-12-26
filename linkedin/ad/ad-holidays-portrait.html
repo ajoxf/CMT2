@@ -12,7 +12,7 @@
   .top { width:100%; display:flex; justify-content:space-between; align-items:center; }
   .top img { height:36px; }
   .pill { font-size:16px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
-  .tree { margin-top:20px; }
+  .tree { margin-top:0; }
   .k { margin-top:18px; font-size:17px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--lime); }
   h1 { margin-top:14px; font-size:112px; font-weight:500; line-height:.95; letter-spacing:-.05em; }
   h1 em { font-style:normal; font-weight:700; color:var(--lime); }
@@ -25,7 +25,7 @@
 <body><div class="ad">
   <svg id="snow" width="1080" height="1350"></svg>
   <div class="top"><img src="logo.png" alt="FinCoursa"><div class="pill">Season's Greetings</div></div>
-  <svg class="tree" id="tree" width="700" height="660" viewBox="0 0 700 660"></svg>
+  <svg class="tree" id="tree" width="700" height="690" viewBox="0 0 700 690"></svg>
   <div class="k">From All of Us at FinCoursa</div>
   <h1>Happy <em>Holidays</em></h1>
   <div class="sub">May Your Holidays Be <span>Calm</span><br>and Your Charts Trend <span>Clean</span></div>
@@ -43,11 +43,11 @@
   const V = location.hash.slice(1) || 'tree';
   if (V === 'tree') {
   // candlestick tree
-  const t = document.getElementById('tree'), cx = 350, rows = 9, T0 = 120, rowH = 54, cw = 18, gap = 13;
+  const t = document.getElementById('tree'), cx = 350, rows = 9, T0 = 150, rowH = 54, cw = 18, gap = 13;
   for (let i = 0; i < rows; i++) {
     const n = 1 + i * 2, y = T0 + i * rowH, w = n * cw + (n - 1) * gap, x0 = cx - w / 2;
     for (let j = 0; j < n; j++) {
-      const x = x0 + j * (cw + gap), up = r() > 0.22, h = 22 + r() * 18, by = y + (rowH - h) / 2 - 4;
+      const x = x0 + j * (cw + gap), up = i === 0 || r() > 0.22, h = 22 + r() * 18, by = y + (rowH - h) / 2 - 4;
       const RG = location.search.includes('rg'); const col = up ? (RG ? '#2ecc71' : '#d6fd3b') : (RG ? '#ff4d4d' : 'rgba(255,255,255,.85)');
       el(t, 'line', { x1: x + cw/2, x2: x + cw/2, y1: by - 6 - r()*5, y2: by + h + 6 + r()*5, stroke: col, 'stroke-width': 2, opacity: .9 });
       el(t, 'rect', { x, y: by, width: cw, height: h, rx: 2.5, fill: (up || RG) ? col : '#000', stroke: col, 'stroke-width': 2 });
@@ -57,22 +57,37 @@
   const ty = T0 + rows * rowH;
   el(t, 'rect', { x: cx - 22, y: ty + 2, width: 44, height: 40, rx: 4, fill: 'rgba(255,255,255,.06)', stroke: 'rgba(255,255,255,.3)', 'stroke-width': 2 });
   el(t, 'line', { x1: 40, x2: 660, y1: ty + 44, y2: ty + 44, stroke: 'rgba(255,255,255,.25)', 'stroke-width': 2 });
-  // santa hat: floppy, tilted, fluffy trim
-  const HAT = location.search.includes('lime') ? ['#d6fd3b', '#a9cf14', '#e9ff86'] : ['#e3342f', '#a81d1c', '#f2665f'];
-  const hb = T0 + 46, hx = cx - 6;
-  const hg = el(t, 'g', { transform: `rotate(-17 ${hx} ${hb})` });
-  el(hg, 'path', { d: `M${hx-58},${hb} C${hx-62},${hb-72} ${hx-24},${hb-132} ${hx+30},${hb-130} C${hx+84},${hb-128} ${hx+122},${hb-92} ${hx+134},${hb-30} C${hx+112},${hb-68} ${hx+84},${hb-84} ${hx+64},${hb-72} C${hx+58},${hb-48} ${hx+58},${hb-22} ${hx+56},${hb} Z`, fill: HAT[0] });
-  // fold shadow and highlight
-  el(hg, 'path', { d: `M${hx+64},${hb-72} C${hx+84},${hb-84} ${hx+112},${hb-68} ${hx+134},${hb-30} C${hx+104},${hb-56} ${hx+82},${hb-62} ${hx+66},${hb-52} Z`, fill: HAT[1] });
-  el(hg, 'path', { d: `M${hx+40},${hb-2} C${hx+44},${hb-40} ${hx+52},${hb-66} ${hx+64},${hb-72} C${hx+58},${hb-46} ${hx+58},${hb-22} ${hx+56},${hb} Z`, fill: HAT[1], opacity: .7 });
-  el(hg, 'path', { d: `M${hx-40},${hb-10} C${hx-40},${hb-64} ${hx-12},${hb-108} ${hx+24},${hb-116} C${hx-2},${hb-96} ${hx-22},${hb-60} ${hx-26},${hb-10} Z`, fill: HAT[2], opacity: .55 });
-  // fluffy brim
-  for (let x = hx - 70, k = 0; x <= hx + 70; x += 10, k++) el(hg, 'circle', { cx: x, cy: hb + 8 + (k % 2 ? 3 : -2), r: 14 + (k % 3), fill: '#e6e6e6' });
-  for (let x = hx - 70, k = 0; x <= hx + 70; x += 10, k++) el(hg, 'circle', { cx: x, cy: hb + 4 + (k % 2 ? 2 : -3), r: 13 + (k % 3), fill: '#fff' });
-  // fluffy pompom
-  const px = hx + 138, py = hb - 26;
-  el(hg, 'circle', { cx: px + 3, cy: py + 4, r: 24, fill: '#dcdcdc' });
-  [[0,0,20],[-12,-8,12],[12,-9,12],[-13,8,12],[12,9,12],[0,-15,11],[0,15,11]].forEach(([dx, dy, rr]) => el(hg, 'circle', { cx: px + dx, cy: py + dy, r: rr, fill: '#fff' }));
+  const TOP = (location.search.match(/top=(\w+)/) || [, 'star'])[1];
+  const starAt = (x, y, R, glow) => { const q = []; for (let k = 0; k < 10; k++) { const an = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? R*.42 : R; q.push((x + rr*Math.cos(an)).toFixed(1) + ',' + (y + rr*Math.sin(an)).toFixed(1)); }
+    if (glow) { el(t, 'circle', { cx: x, cy: y, r: R*2.1, fill: 'rgba(214,253,59,.10)' }); el(t, 'circle', { cx: x, cy: y, r: R*1.5, fill: 'rgba(214,253,59,.16)' }); }
+    el(t, 'polygon', { points: q.join(' '), fill: '#d6fd3b' }); };
+  const label = (x, y, txt, anchor, col) => { const e = el(t, 'text', { x, y, 'text-anchor': anchor || 'middle', fill: col || '#d6fd3b', 'font-size': 15, 'font-weight': 700, 'letter-spacing': '2.5', 'font-family': 'Satoshi' }); e.textContent = txt; };
+  if (TOP === 'star' || TOP === 'gifts') {
+    // star breaking above a resistance line
+    const ry = T0 - 14;
+    el(t, 'line', { x1: 60, x2: 640, y1: ry, y2: ry, stroke: 'rgba(255,255,255,.35)', 'stroke-width': 2, 'stroke-dasharray': '7 9' });
+    if (TOP === 'star') label(640, ry - 12, 'RESISTANCE BROKEN', 'end', 'rgba(255,255,255,.6)');
+    starAt(cx, T0 - 58, 36, true);
+  }
+  if (TOP === 'candle') {
+    // the tip is a big bullish breakout candle
+    el(t, 'circle', { cx, cy: T0 - 40, r: 80, fill: 'rgba(214,253,59,.10)' });
+    el(t, 'line', { x1: cx, x2: cx, y1: T0 - 112, y2: T0 + 34, stroke: '#d6fd3b', 'stroke-width': 4 });
+    el(t, 'rect', { x: cx - 18, y: T0 - 96, width: 36, height: 112, rx: 4, fill: '#d6fd3b' });
+    starAt(cx, T0 - 128, 18, false);
+    label(cx + 40, T0 - 70, 'BREAKOUT', 'start');
+  }
+  if (TOP === 'gifts') {
+    // presents under the tree
+    const gy = T0 + rows * rowH + 44;
+    [[cx - 120, 58, 34, '#ff4d4d', '#d6fd3b'], [cx - 64, 40, 26, '#d6fd3b', '#ff4d4d'], [cx + 68, 52, 30, '#2ecc71', '#ffffff'], [cx + 122, 38, 24, '#ffffff', '#ff4d4d']].forEach(([x, w, h, box, rib]) => {
+      el(t, 'rect', { x: x - w/2, y: gy - h, width: w, height: h, rx: 4, fill: box });
+      el(t, 'rect', { x: x - 4, y: gy - h, width: 8, height: h, fill: rib });
+      el(t, 'rect', { x: x - w/2, y: gy - h*.55, width: w, height: 7, fill: rib });
+      el(t, 'ellipse', { cx: x - 9, cy: gy - h - 7, rx: 10, ry: 6, fill: 'none', stroke: rib, 'stroke-width': 4, transform: `rotate(-25 ${x-9} ${gy-h-7})` });
+      el(t, 'ellipse', { cx: x + 9, cy: gy - h - 7, rx: 10, ry: 6, fill: 'none', stroke: rib, 'stroke-width': 4, transform: `rotate(25 ${x+9} ${gy-h-7})` });
+    });
+  }
   }
   const t2 = document.getElementById('tree');
   const star = (g, x, y, R, f) => { const q = []; for (let k = 0; k < 10; k++) { const a = -Math.PI/2 + k*Math.PI/5, rr = k % 2 ? R*.42 : R; q.push((x + rr*Math.cos(a)).toFixed(1) + ',' + (y + rr*Math.sin(a)).toFixed(1)); } el(g, 'polygon', { points: q.join(' '), fill: f }); };
