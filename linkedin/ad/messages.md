@@ -197,3 +197,10 @@ Disclaimer: All views, thoughts and teaching in this masterclass are solely thos
 
 Subject: Level 2 Live Masterclass: Chart Analysis & Technical Indicators with Dean Rogers, CMT
 Preview text: A two-day live masterclass with Dean Rogers, CMT. 29 & 30 January 2027, $239.
+
+## Happy Holidays 2026 (design: happy-holidays-2026, draft)
+
+- Image: candlestick Christmas tree (red and green candles), star breaking resistance, presents underneath.
+- Headline: Happy Holidays. Subline: May Your Holidays Be Calm and Your Charts Trend Clean.
+- Email subject: Happy Holidays from FinCoursa
+- WhatsApp / LinkedIn caption: Happy Holidays from all of us at FinCoursa, may your charts trend clean in 2027: https://fincoursa.com/?v=whatsapp

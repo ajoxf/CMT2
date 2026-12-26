@@ -1,6 +1,6 @@
 const { chromium } = require('playwright');
 // usage: node render_holidays.js name:hash:query ...   e.g. happy-holidays-2026:tree:rg&top=star
-const J = process.argv.slice(2).length ? process.argv.slice(2) : ['happy-holidays-2026:tree:rg&top=star'];
+const J = process.argv.slice(2).length ? process.argv.slice(2) : ['happy-holidays-2026:tree:rg&top=gifts'];
 (async () => {
   const b = await chromium.launch();
   for (const j of J) {
